@@ -1293,41 +1293,6 @@ export default function App() {
         {renderLearning()}
       </section>
 
-      <section className="result">
-        <div className="result-head">
-          <h2>{tr('previewTitle')}</h2>
-          {activeSelection && (
-            <button
-              className="ghost"
-              onClick={() => void removeItem(activeSelection.createdAt)}
-              type="button"
-            >
-              {tr('previewDelete')}
-            </button>
-          )}
-        </div>
-
-        {activeSelection ? (
-          <div className="preview">
-            <img src={activeSelection.dataUrl} alt={tr('previewTitle')} />
-            <dl>
-              <div>
-                <dt>{tr('previewSize')}</dt>
-                <dd>
-                  {activeSelection.width} × {activeSelection.height}
-                </dd>
-              </div>
-              <div>
-                <dt>{tr('previewSource')}</dt>
-                <dd>{sourceLabel(activeSelection.source, tr)}</dd>
-              </div>
-            </dl>
-          </div>
-        ) : (
-          <p className="placeholder">{tr('previewEmpty')}</p>
-        )}
-      </section>
-
       <section className="history">
         <div className="result-head">
           <h2>
@@ -1383,6 +1348,41 @@ export default function App() {
           </ul>
         ) : (
           <p className="placeholder">{tr('historyEmpty')}</p>
+        )}
+      </section>
+
+      <section className="result">
+        <div className="result-head">
+          <h2>{tr('previewTitle')}</h2>
+          {activeSelection && (
+            <button
+              className="ghost"
+              onClick={() => void removeItem(activeSelection.createdAt)}
+              type="button"
+            >
+              {tr('previewDelete')}
+            </button>
+          )}
+        </div>
+
+        {activeSelection ? (
+          <div className="preview">
+            <img src={activeSelection.dataUrl} alt={tr('previewTitle')} />
+            <dl>
+              <div>
+                <dt>{tr('previewSize')}</dt>
+                <dd>
+                  {activeSelection.width} × {activeSelection.height}
+                </dd>
+              </div>
+              <div>
+                <dt>{tr('previewSource')}</dt>
+                <dd>{sourceLabel(activeSelection.source, tr)}</dd>
+              </div>
+            </dl>
+          </div>
+        ) : (
+          <p className="placeholder">{tr('previewEmpty')}</p>
         )}
       </section>
 

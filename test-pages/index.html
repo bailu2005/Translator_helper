@@ -4,6 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Translator Helper 测试页</title>
+    <script>
+      if (new URLSearchParams(window.location.search).get('clean') === '1') {
+        document.documentElement.classList.add('clean');
+      }
+    </script>
     <style>
       body {
         background: #faf7f2;
@@ -75,6 +80,21 @@
         display: block;
         height: 400px;
         width: 320px;
+      }
+
+      .clean main {
+        max-width: none;
+        padding: 16px;
+      }
+
+      .clean h1,
+      .clean .tips,
+      .clean .case h2 {
+        display: none;
+      }
+
+      .clean .grid {
+        margin-top: 0;
       }
     </style>
   </head>

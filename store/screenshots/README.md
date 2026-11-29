@@ -38,3 +38,30 @@ store/
 - 不要展示未实现的功能（自动气泡检测、GPU）
 - 浏览器缩放保持 100%
 - 截图时保留侧边栏，让人能看出扩展在做什么
+
+## 重新截图（推荐）
+
+1. 打开无干扰的测试页：
+
+   ```text
+   test-pages/index.html?clean=1
+   ```
+
+2. 打开侧边栏，完成框选/翻译/学习卡等状态
+3. 运行截图脚本，然后在倒计时内切换到浏览器窗口：
+
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File scripts/capture-store-shot.ps1 -Out store/screenshots/01-main.png
+   ```
+
+4. 脚本会截取浏览器内容区（不含标签栏、地址栏、书签栏），并输出精确的 **1280×800** PNG
+5. 依次生成：
+
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File scripts/capture-store-shot.ps1 -Out store/screenshots/02-learning-card.png
+   powershell -ExecutionPolicy Bypass -File scripts/capture-store-shot.ps1 -Out store/screenshots/03-vocabulary.png
+   powershell -ExecutionPolicy Bypass -File scripts/capture-store-shot.ps1 -Out store/screenshots/04-settings.png
+   powershell -ExecutionPolicy Bypass -File scripts/capture-store-shot.ps1 -Out store/screenshots/05-history.png
+   ```
+
+截图窗口建议调整到接近 16:10；脚本会自动缩放并居中，多余区域用白色填充。

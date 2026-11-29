@@ -2,7 +2,7 @@
   "name": "translator-helper",
   "description": "框选网页图片/漫画文字，本地 OCR 识别并翻译到侧边栏",
   "private": true,
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
   "scripts": {
     "dev": "wxt",
@@ -17,6 +17,7 @@
     "format:check": "prettier --check .",
     "test": "vitest run --passWithNoTests",
     "setup:ocr": "node scripts/setup-ocr-assets.mjs",
+    "icons": "uv run --project ocr-service --no-sync python scripts/generate-icons.py",
     "postinstall": "wxt prepare"
   },
   "dependencies": {

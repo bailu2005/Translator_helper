@@ -13,7 +13,7 @@
    - `README.md`
 4. 检查：`git log --oneline -10`、`git status`
 5. 启动本地服务：`cd ocr-service; uv run app.py`（或 `run.cmd`）
-6. 继续下一个阶段（当前：P4.5 已完成，0.2.0 可打包发布；P4.2/P4.3/P4.4 暂缓）
+6. 继续下一个阶段（当前：P4.5 已完成，0.2.1 可打包发布；P4.2/P4.3/P4.4 暂缓）
 
 ## 新会话提示词（可直接粘贴）
 
@@ -21,7 +21,7 @@
 项目：D:\Translator_helper（GitHub: bailu2005/Translator_helper）
 请先读 docs/HANDOFF.md、docs/ENGINEERING_LOG.md、docs/PROJECT_WHITEPAPER.md、README.md，
 并检查 git log / git status。
-当前阶段：P4.5 完成（0.2.0 可打包发布），P4.2/P4.3/P4.4 暂缓。
+当前阶段：P4.5 完成（0.2.1 可打包发布），P4.2/P4.3/P4.4 暂缓。
 下一步：如需增强，再按 docs/ENGINEERING_LOG.md 7.4 补做自动气泡检测 / GPU / ONNX。
 约束：只做日文漫画；所有按钮遵循 UI 反馈规范；大改动先说明方案；完成后 commit/push。
 ```
@@ -38,7 +38,7 @@
 
 ## 当前状态
 
-- 已完成 P0–P3.5、P4.1、P4.5（截至 2026-11-23），版本 `0.2.0`
+- 已完成 P0–P3.5、P4.1、P4.5（截至 2026-11-29），版本 `0.2.1`
 - 最新提交以 `git log` 为准
 - P4.1：Firefox 构建、`sidebar_action`、平台侧栏/脚本注入抽象、扩展 ID 与数据声明
 - P4.5：隐私政策、GitHub Pages 文档页、zip 打包、`v*` tag 自动 Release

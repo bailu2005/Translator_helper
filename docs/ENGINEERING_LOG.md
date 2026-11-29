@@ -4,8 +4,8 @@
 > 详细设计与架构见 [项目搭建白皮书](PROJECT_WHITEPAPER.md)。
 > 新开窗口继续项目时，先读 [新会话接续指南](HANDOFF.md)。
 
-- 最后更新：2026-11-23
-- 当前阶段：P4.5 完成（0.2.0 可打包发布）；P4.2/P4.3/P4.4 暂缓
+- 最后更新：2026-11-29
+- 当前阶段：P4.5 完成（0.2.1 可打包发布）；P4.2/P4.3/P4.4 暂缓
 
 ---
 
@@ -166,7 +166,7 @@ uv run app.py               # 启动服务，默认 127.0.0.1:8765
 - **P4.3**：暂缓——GPU / DirectML（ocr-service 设备自动检测与 `/health` 上报；本机 MX330 2GB 需实测）
 - **P4.4**：暂缓——浏览器内 ONNX / WebGPU（模型导出、体积、性能验证）
 - **P4.5**：✅ 发布准备
-  - 版本升至 `0.2.0`
+  - 版本升至 `0.2.1`；新增 16/32/48/128 图标与 Edge 300 商店图标
   - 隐私政策 `docs/PRIVACY.md` + `docs/index.md` / `_config.yml`（可走 GitHub Pages `/docs`）
   - 本地 zip：`npm run zip` / `zip:firefox`；默认关闭 sources zip（未来 AMO 再开启）
   - `.github/workflows/release.yml`：`v*` tag 自动构建并创建 GitHub Release，附加 Chrome/Firefox zip
@@ -233,3 +233,4 @@ uv run app.py               # 启动服务，默认 127.0.0.1:8765
 | 2026-11-23 | P3.5 历史关联译文/学习卡 + 错误分类/内联重试 + i18n（简中/繁中/英文）      | 本次提交              |
 | 2026-11-23 | P4.1 Firefox 适配（sidebar_action、平台 API 抽象、manifest）               | 本次提交              |
 | 2026-11-23 | P4.5 发布准备（0.2.0、隐私政策、zip、Release CI；暂不上架）                | 本次提交              |
+| 2026-11-29 | P4.5 图标 0.2.1（16/32/48/128 + Edge 300，接入 manifest icons）            | 本次提交              |

@@ -20,7 +20,7 @@
 - P3.4 生词本（去重、搜索、删除、导出 CSV/JSON）✅
 - P3.5 历史关联译文/学习卡、错误体验、i18n（简中/繁中/英文）✅
 - P4.1 Firefox 适配（sidebar_action、注入回退、manifest）✅
-- P4.5 发布准备（0.2.0、隐私政策、zip、Release CI）✅
+- P4.5 发布准备（0.2.1 图标、隐私政策、zip、Release CI）✅
 
 ## OCR 架构
 
@@ -64,8 +64,8 @@ npm.cmd run zip:firefox    # .output/translator-helper-<version>-firefox.zip
 打 `v*` tag 后，GitHub Actions 会自动构建并创建 Release，附加 Chrome / Firefox zip：
 
 ```powershell
-git tag v0.2.0
-git push origin v0.2.0
+git tag v0.2.1
+git push origin v0.2.1
 ```
 
 当前版本仅做本地 zip / CI 发布，暂不上架商店。源码 sources zip 默认关闭；未来提交 Firefox AMO 时再按需开启。

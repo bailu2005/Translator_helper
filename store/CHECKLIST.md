@@ -11,9 +11,9 @@
 - [x] 商店文案：`store/listing-zh.md`
 - [x] 审核说明：`store/reviewer-notes.md`
 - [x] 隐私政策：`docs/PRIVACY.md`
-- [ ] 隐私政策商店 URL（建议自定义域名或 Cloudflare Pages）
-- [ ] 截图 1280×800（3–5 张）
-- [ ] Chrome 小宣传图 440×280（建议）
+- [x] 隐私政策商店 URL：暂用 GitHub blob；稳定后可换自定义域名
+- [x] 截图 1280×800（5 张，`store/screenshots/`）
+- [ ] Chrome 小宣传图 440×280（可选）
 - [ ] 开发者账号（Edge / Chrome / Firefox）
 
 ## 截图清单
